@@ -16,21 +16,21 @@ export const scenes = [
   {
     id: "hall",
     titre: "Entrée de la galerie",
-    panorama: "https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=2400&q=80",
+    panorama: "https://ibrahimtechlab.github.io/coco_cdn/mp4_videos/00557.mp4",
     narration:
       "Bienvenue dans l’univers de COCO DESIGN. Ici, chaque espace est une invitation à ralentir et à regarder autrement."
   },
   {
     id: "tableaux",
     titre: "Salle des tableaux",
-    panorama: "https://images.unsplash.com/photo-1529421306624-43e1f9bdb1f4?auto=format&fit=crop&w=2400&q=80",
+    panorama: "https://ibrahimtechlab.github.io/coco_cdn/mp4_videos/00615.mp4",
     narration:
       "La peinture est le point de départ. Couleurs, textures et silences se rencontrent pour raconter l’invisible."
   },
   {
     id: "mobilier",
     titre: "Mobilier & aménagement",
-    panorama: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=2400&q=80",
+    panorama: "https://ibrahimtechlab.github.io/coco_cdn/mp4_videos/00582.mp4",
     narration:
       "Chez COCO DESIGN, l’art quitte le mur. Le bois devient forme, usage et émotion."
   }
@@ -70,7 +70,7 @@ export const mobilier = [
     id: 1,
     nom: "Fauteuil sculpté",
     materiau: "Bois massif",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://ibrahimtechlab.github.io/coco_cdn/mp4_videos/00616.mp4",
     description:
       "Pièce unique, sculptée à la main, pensée pour le confort et la présence."
   },
@@ -78,7 +78,7 @@ export const mobilier = [
     id: 2,
     nom: "Table basse organique",
     materiau: "Bois & résine",
-    image: "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?auto=format&fit=crop&w=1200&q=80",
+    image: "https://ibrahimtechlab.github.io/coco_cdn/mp4_videos/00582.mp4",
     description:
       "Une table qui épouse la forme naturelle du bois, entre stabilité et mouvement."
   }
